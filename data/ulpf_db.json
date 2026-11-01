@@ -1,0 +1,301 @@
+{
+  "records": [
+    {
+      "event_id": "ULPF-2026-00001",
+      "timestamp": "2026-11-01T10:52:23.790Z",
+      "source": {
+        "type": "firewall",
+        "ip": "203.0.113.88",
+        "port": 61234,
+        "hostname": null
+      },
+      "destination": {
+        "ip": "10.0.0.15",
+        "port": 22,
+        "hostname": null
+      },
+      "network": {
+        "protocol": "TCP",
+        "bytes_in": null,
+        "bytes_out": null
+      },
+      "event": {
+        "category": "network",
+        "type": "firewall_connection",
+        "action": "DENY",
+        "severity": "MEDIUM",
+        "signature_id": "ASA-106023"
+      },
+      "user": {
+        "name": null,
+        "domain": null,
+        "id": null
+      },
+      "message": "Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+      "raw_log": "%ASA-4-106023: Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+      "processing_status": "success",
+      "parsing_error": null,
+      "format_detected": "Firewall_ASA",
+      "enrichment": {
+        "source_ip_type": "public",
+        "destination_ip_type": "private",
+        "is_suspicious": false,
+        "suspicious_reasons": [
+          "Inbound traffic from external public IP was blocked by perimeter firewall ACL"
+        ],
+        "threat_indicator": null,
+        "standardized_severity": "MEDIUM",
+        "extracted_fields_count": 9,
+        "enriched_fields_count": 5
+      },
+      "additional_fields": {
+        "vendor": "Cisco",
+        "product": "ASA",
+        "event_code": "106023",
+        "severity_level": 4,
+        "message_detail": "Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]"
+      }
+    },
+    {
+      "event_id": "ULPF-2026-00001",
+      "timestamp": "2026-11-01T10:51:36.136Z",
+      "source": {
+        "type": "firewall",
+        "ip": null,
+        "port": null,
+        "hostname": null
+      },
+      "destination": {
+        "ip": null,
+        "port": null,
+        "hostname": null
+      },
+      "network": {
+        "protocol": "TCP",
+        "bytes_in": null,
+        "bytes_out": null
+      },
+      "event": {
+        "category": "network",
+        "type": "Cisco ASA Firewall Parser",
+        "action": "INFO",
+        "severity": "INFORMATIONAL",
+        "signature_id": null
+      },
+      "user": {
+        "name": null,
+        "domain": null,
+        "id": null
+      },
+      "message": "Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+      "raw_log": "%ASA-4-106023: Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+      "processing_status": "partial",
+      "parsing_error": null,
+      "format_detected": "Firewall_ASA",
+      "enrichment": {
+        "source_ip_type": "unknown",
+        "destination_ip_type": "unknown",
+        "is_suspicious": false,
+        "suspicious_reasons": [],
+        "threat_indicator": null,
+        "standardized_severity": "INFORMATIONAL",
+        "extracted_fields_count": 4,
+        "enriched_fields_count": 4
+      },
+      "additional_fields": {
+        "event_code": "106023",
+        "message": "Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+        "event_id": "106023"
+      }
+    },
+    {
+      "event_id": "ULPF-2026-00001",
+      "timestamp": "2026-11-01T10:51:23.423Z",
+      "source": {
+        "type": "firewall",
+        "ip": null,
+        "port": null,
+        "hostname": null
+      },
+      "destination": {
+        "ip": null,
+        "port": null,
+        "hostname": null
+      },
+      "network": {
+        "protocol": "TCP",
+        "bytes_in": null,
+        "bytes_out": null
+      },
+      "event": {
+        "category": "network",
+        "type": "Cisco ASA Firewall Parser",
+        "action": "INFO",
+        "severity": "INFORMATIONAL",
+        "signature_id": null
+      },
+      "user": {
+        "name": null,
+        "domain": null,
+        "id": null
+      },
+      "message": "Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+      "raw_log": "%ASA-4-106023: Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+      "processing_status": "partial",
+      "parsing_error": null,
+      "format_detected": "Firewall_ASA",
+      "enrichment": {
+        "source_ip_type": "unknown",
+        "destination_ip_type": "unknown",
+        "is_suspicious": false,
+        "suspicious_reasons": [],
+        "threat_indicator": null,
+        "standardized_severity": "INFORMATIONAL",
+        "extracted_fields_count": 4,
+        "enriched_fields_count": 4
+      },
+      "additional_fields": {
+        "event_code": "106023",
+        "message": "Deny tcp src outside:203.0.113.88/61234 dst inside:10.0.0.15/22 by access-group \"OUTSIDE-IN\" [0x0, 0x0]",
+        "event_id": "106023"
+      }
+    }
+  ],
+  "history": [
+    {
+      "id": "HIST-MVXPNQ7K",
+      "file_name": "test.log",
+      "log_source": "firewall",
+      "log_format": "Firewall_ASA",
+      "total_records": 1,
+      "parsed_records": 1,
+      "failed_records": 0,
+      "upload_time": "2026-11-01T10:52:23.792Z",
+      "file_size_bytes": 118,
+      "status": "completed"
+    },
+    {
+      "id": "HIST-MVXPMPFU",
+      "file_name": "test.log",
+      "log_source": "firewall",
+      "log_format": "Firewall_ASA",
+      "total_records": 1,
+      "parsed_records": 1,
+      "failed_records": 0,
+      "upload_time": "2026-11-01T10:51:36.138Z",
+      "file_size_bytes": 118,
+      "status": "completed"
+    },
+    {
+      "id": "HIST-MVXPMFMP",
+      "file_name": "test.log",
+      "log_source": "firewall",
+      "log_format": "Firewall_ASA",
+      "total_records": 1,
+      "parsed_records": 1,
+      "failed_records": 0,
+      "upload_time": "2026-11-01T10:51:23.425Z",
+      "file_size_bytes": 118,
+      "status": "completed"
+    }
+  ],
+  "parsers": [
+    {
+      "id": "parser-cef-default",
+      "name": "ArcSight CEF Standard Parser",
+      "description": "Parses Common Event Format logs with pipe-delimited headers and key-value extensions",
+      "source_type": "cef",
+      "format": "CEF",
+      "enabled": true,
+      "is_custom": false,
+      "field_mappings": {
+        "src": "source_ip",
+        "dst": "destination_ip",
+        "spt": "source_port",
+        "dpt": "destination_port",
+        "proto": "protocol",
+        "act": "action",
+        "suser": "username"
+      },
+      "created_at": "2026-11-01T00:00:00Z"
+    },
+    {
+      "id": "parser-leef-default",
+      "name": "IBM QRadar LEEF 1.0/2.0 Parser",
+      "description": "Parses Log Event Extended Format with tab or custom-delimited attributes",
+      "source_type": "leef",
+      "format": "LEEF",
+      "enabled": true,
+      "is_custom": false,
+      "field_mappings": {
+        "src": "source_ip",
+        "dst": "destination_ip",
+        "srcPort": "source_port",
+        "dstPort": "destination_port",
+        "usrName": "username",
+        "action": "action"
+      },
+      "created_at": "2026-11-01T00:00:00Z"
+    },
+    {
+      "id": "parser-cisco-asa",
+      "name": "Cisco ASA Firewall Parser",
+      "description": "Parses Cisco ASA ACL deny/permit and connection teardown telemetry",
+      "source_type": "firewall",
+      "format": "Firewall_ASA",
+      "enabled": true,
+      "is_custom": false,
+      "regex_pattern": "%(?:ASA|FTD|PIX)-\\d-(?<event_code>\\d+):\\s*(?<message>.*)",
+      "field_mappings": {
+        "message": "message",
+        "event_code": "event_id"
+      },
+      "created_at": "2026-11-01T00:00:00Z"
+    },
+    {
+      "id": "parser-nginx-clf",
+      "name": "Nginx/Apache Combined Log Parser",
+      "description": "Parses standard web server access logs with HTTP verbs, statuses, and client IPs",
+      "source_type": "nginx_access",
+      "format": "Combined_Log_Format",
+      "enabled": true,
+      "is_custom": false,
+      "field_mappings": {
+        "client_ip": "source_ip",
+        "status_code": "http_status",
+        "method": "http_method"
+      },
+      "created_at": "2026-11-01T00:00:00Z"
+    },
+    {
+      "id": "parser-linux-ssh",
+      "name": "Linux SSH & PAM Authentication Parser",
+      "description": "Detects brute-force password failures and successful logins",
+      "source_type": "linux_auth",
+      "format": "Linux_Auth",
+      "enabled": true,
+      "is_custom": false,
+      "field_mappings": {
+        "ip": "source_ip",
+        "user": "username",
+        "port": "source_port"
+      },
+      "created_at": "2026-11-01T00:00:00Z"
+    },
+    {
+      "id": "parser-win-event",
+      "name": "Windows Active Directory Security Events",
+      "description": "Maps Windows Event IDs (4624, 4625, 4672) into unified schema",
+      "source_type": "windows_event",
+      "format": "Windows_Event",
+      "enabled": true,
+      "is_custom": false,
+      "field_mappings": {
+        "event_id": "event_id",
+        "username": "username",
+        "source_ip": "source_ip"
+      },
+      "created_at": "2026-11-01T00:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Universal Log Pre-processing Framework (ULPF)",
+  "description": "Universal, extensible, and scalable log pre-processing framework for NTRO SIH 2026. Features automatic format detection, multi-source parsing, unified security schema normalization, and context enrichment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
